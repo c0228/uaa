@@ -1,0 +1,6 @@
+footer {
+      background: var(--navy-950);
+      color: #94A3B8;
+      padding: 4rem 0 2rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }

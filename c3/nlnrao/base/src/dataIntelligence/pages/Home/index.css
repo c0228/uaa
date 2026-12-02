@@ -1,0 +1,35 @@
+ :root {
+      --navy-950: #060B19;
+      --navy-900: #0B132B;
+      --slate-800: #1C2541;
+      --slate-700: #2A365C;
+      --blue-600: #2563EB;
+      --blue-500: #3B82F6;
+      --blue-100: #DBEAFE;
+      --emerald-500: #10B981;
+      --emerald-600: #059669;
+      --emerald-100: #D1FAE5;
+      --amber-500: #F59E0B;
+      --surface-light: #F8FAFC;
+      --surface-white: #FFFFFF;
+      --border-subtle: #E2E8F0;
+      --text-main: #0F172A;
+      --text-muted: #475569;
+    }
+
+    html {
+      scroll-behavior: smooth !important;
+    }
+
+    body {
+      font-family: 'Roboto', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--text-main);
+      background-color: var(--surface-light);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, h5, h6, .brand-font {
+      font-family: 'Plus Jakarta Sans', 'Roboto', sans-serif;
+      letter-spacing: -0.02em;
+    }

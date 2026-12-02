@@ -46,6 +46,7 @@
   <div align="center" class="row">
 	<div class="col-md-12"><h4><b>Bentonite Market Report</b></h4></div>
   </div>
+  <?php include_once 'templates/bentonite-mreports/trade-importers-exporters-list.php'; ?>
   <div class="row">
 	<div class="col-md-12">
 	<!-- -->
@@ -384,8 +385,8 @@
 	<!-- -->
 	</div>
   </div>
-  <?php include_once 'templates/bentonite-mreports/trade-importers-exporters-list.php'; ?>
-  <?php include_once 'templates/bentonite-mreports/china/index.php'; ?>
+  
+  <!--?php include_once 'templates/bentonite-mreports/china/index.php'; ?-->
   <div class="row">
 	<div class="col-md-6"></div>
 	<div class="col-md-6">

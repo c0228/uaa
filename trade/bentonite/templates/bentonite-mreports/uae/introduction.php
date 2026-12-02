@@ -26,7 +26,23 @@
 </div>
 
 <div class="list-group">
-	<div class="list-group-item" style="background-color:#eee;">
+	<div class="list-group-item mtop15p" style="background-color:#eee;">
+		<div class="mtop15p"><h5><b>Tips Before Pitching UAE Buyers</b></h5></div>
+			<div>
+				<ul>
+					<li class="mtop15p"><b>Specify your grade clearly:</b><br/> UAE buyers separate <b>API 13A / OCMA drilling grade</b> (for oilfields) 
+					from <b>civil/piling grade</b> (for foundation and tunneling work) and <b>foundry grade</b>.</li>
+					<li class="mtop15p"><b>Lead with lab test reports"</b><br/> Include your swelling index, viscosity (viscometer dial reading at 600 RPM), 
+					fluid loss (filtrate volume), and moisture percentage in your initial email.</li>
+					<li class="mtop15p"><b>Quote CIF (Cost, Insurance, and Freight) Jebel Ali or Fujairah:</b> Most UAE importers prefer CIF pricing to 
+					Jebel Ali Port (Dubai) or Port of Fujairah in 25 kg/50 kg HDPE bags or 1 MT jumbo bags.</li>
+				</ul>
+		</div>
+	</div>
+</div>
+
+<div class="list-group">
+	<div class="list-group-item mtop15p bg-grey">
 	<!-- -->
 	<div class="row">
 		<div class="col-md-6" style="border-right:1px solid #ccc;">
@@ -56,19 +72,3 @@
 				<!-- -->
 				</div>
 </div>
-
-<div class="list-group">
-	<div class="list-group-item mtop15p" style="background-color:#eee;">
-		<div class="mtop15p"><h5><b>Tips Before Pitching UAE Buyers</b></h5></div>
-			<div>
-				<ul>
-					<li class="mtop15p"><b>Specify your grade clearly:</b><br/> UAE buyers separate <b>API 13A / OCMA drilling grade</b> (for oilfields) 
-					from <b>civil/piling grade</b> (for foundation and tunneling work) and <b>foundry grade</b>.</li>
-					<li class="mtop15p"><b>Lead with lab test reports"</b><br/> Include your swelling index, viscosity (viscometer dial reading at 600 RPM), 
-					fluid loss (filtrate volume), and moisture percentage in your initial email.</li>
-					<li class="mtop15p"><b>Quote CIF (Cost, Insurance, and Freight) Jebel Ali or Fujairah:</b> Most UAE importers prefer CIF pricing to 
-					Jebel Ali Port (Dubai) or Port of Fujairah in 25 kg/50 kg HDPE bags or 1 MT jumbo bags.</li>
-				</ul>
-		</div>
-	</div>
-</div>			

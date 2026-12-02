@@ -13,11 +13,11 @@ const TitleTopSection = () =>{
     }]);
  };
  return (<div>
-    <div style={{ display:'flex', backgroundColor:'#065fc5', padding:'15px', borderBottom:'1px solid #ccc' }}>
+    <div style={{ display:'flex', backgroundColor:'#333', padding:'15px', borderBottom:'1px solid #ccc' }}>
         <div style={{ width:'26%'}}>
             {/** */}
             <div className="page-title">
-                <div className="title-icon"><i className="fa fa-newspaper-o" style={{ color:'#065fc5' }}></i></div>
+                <div className="title-icon"><i className="fa fa-newspaper-o" style={{ color:'#333' }}></i></div>
                 <div>
                     <h1 style={{ color:'#fff' }}>News Feed</h1>
                     <p style={{ color:'#eee' }}>Discover what's happening in your community</p>
@@ -32,15 +32,15 @@ const TitleTopSection = () =>{
         <div style={{ width:'3%'}}>
             <div style={{ paddingTop:'5px', paddingLeft:'8px' }}>
                 <Button type="light" size={11}>
-                    <Icon type="FontAwesome" name="fa-filter" color="#065fc5" size={16} />
+                    <Icon type="FontAwesome" name="fa-filter" color="#333" size={16} />
                 </Button>
             </div>
         </div>
         <div style={{ width:'10%'}}>
             <div style={{ paddingTop:'5px', paddingLeft:'8px' }}>
-                <Button type="light" size={12}  style={{ paddingLeft:'8px', color:'#065fc5' }} 
+                <Button type="light" size={12}  style={{ paddingLeft:'8px', color:'#333' }} 
                     onClick={()=>CreateArticleHandler()}>
-                    <Icon type="FontAwesome" name="fa-plus-circle" color="#065fc5" size={12} style={{ marginRight:'5px' }} />
+                    <Icon type="FontAwesome" name="fa-plus-circle" color="#333" size={12} style={{ marginRight:'5px' }} />
                     <b>Create an Article</b>
                 </Button>
             </div>

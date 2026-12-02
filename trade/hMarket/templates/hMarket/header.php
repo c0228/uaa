@@ -3,6 +3,7 @@
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 <style>
+sup { font-size:18px; }
 .code-bg { background-color:#d63384;color:#fff; }
 code { border:1px solid #d63384;padding:5px;font-size:12px;border-radius:8px; }
 html, body { font-family: Arial, Roboto, sans-serif; }

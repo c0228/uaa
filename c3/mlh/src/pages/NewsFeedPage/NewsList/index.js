@@ -4,6 +4,7 @@ import { AppColors } from "@Utils/AppColors.js";
 import ScrollToTop from "@Components/UIElements/ScrollToTop/index.js";
 import NewsCard from "@Components/NewsFeedModule/NewsCard/index.js";
 import TitleTopSection from "./components/title-top-section/index.js";
+import SCardTemplate1 from "@Templates/NewsFeedModule/SCardTemplate1/index.js";
 import NCardTemplate1 from "@Templates/NewsFeedModule/NCardTemplate1/index.js";
 import NCardTemplate2 from "@Templates/NewsFeedModule/NCardTemplate2/index.js";
 import Header1 from "@Templates/Header1/index.js";
@@ -24,6 +25,11 @@ const NewsList = () =>{
    <Header1 />
    <TitleTopSection />
    <ContainerFluid>
+      <Row className="mtop15p">
+        <Col md={12}>
+          <SCardTemplate1 />
+        </Col>
+      </Row>
       <Row className="mtop15p">
         <Col md={4}>
           <NCardTemplate1 />

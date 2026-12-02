@@ -21,7 +21,7 @@ const Header1 = ()=>{
    <div className="d-flex">
       <ul className="navbar-nav">
       <li className="nav-item">
-        <a className="nav-link active" href="#" style={{ color:'#065fc5' }}>
+        <a className="nav-link active" href="#" style={{ color:'#000' }}>
          {/*<Icon type="FontAwesome" name="fa-newspaper-o" size={10} style={{ marginRight:'5px' }} /> */}
          <span><b>News Feed</b></span>
         </a>
