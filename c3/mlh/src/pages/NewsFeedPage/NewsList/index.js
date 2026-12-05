@@ -1,7 +1,7 @@
 import React, { useState,  useEffect } from "react";
 import { ContainerFluid, Row, Col, Icon, Card, Select, TextBox, Autocomplete, Button  } from "e-ui-react";
 import { AppColors } from "@Utils/AppColors.js";
-import ScrollToTop from "@Components/UIElements/ScrollToTop/index.js";
+import ScrollToTop from "./components/scroll-to-top/index.js";
 import NewsCard from "@Components/NewsFeedModule/NewsCard/index.js";
 import TitleTopSection from "./components/title-top-section/index.js";
 import SCardTemplate1 from "@Templates/NewsFeedModule/SCardTemplate1/index.js";
@@ -23,7 +23,7 @@ const NewsList = () =>{
    <CreateNewsArticle />
    <ScrollToTop />
    <Header1 />
-   <TitleTopSection />
+   {/*<TitleTopSection />*/}
    <ContainerFluid>
       <Row className="mtop15p">
         <Col md={12}>
