@@ -1,0 +1,108 @@
+import React from "react";
+import { Row, Col, Button, Icon } from "e-ui-react";
+import { BoardTag } from "@Components/NewsFeedModule/BoardTag/index.js";
+
+/**
+ * Reusable Article Card
+ * variant: "compact" (default 2-col list) | "featured" (full-width lead row)
+ */
+export const NFCard = ({ index, data, variant = "compact" }) => {
+  const isFeatured = variant === "featured";
+
+  return (
+    <div style={{ display: "flex", alignItems: "flex-start", marginTop: "10px" }}>
+      <div style={{ width: isFeatured ? "9%" : "13%", minWidth: "44px" }}>
+        <span
+          style={{
+            fontSize: isFeatured ? "44px" : "38px",
+            lineHeight: 1,
+            color: "#0d6efd",
+          }}
+        >
+          <b>{index}</b>
+        </span>
+      </div>
+
+      <div style={{ width: isFeatured ? "91%" : "87%" }}>
+        <div style={{ display: "flex", alignItems: "flex-start" }}>
+          <img
+            style={{
+              width: isFeatured ? "34%" : "30%",
+              height: "auto",
+              borderRadius: "8px",
+              objectFit: "cover",
+            }}
+            src={data?.img}
+            alt={data?.title}
+          />
+
+          <div style={{ width: isFeatured ? "66%" : "70%", paddingLeft: "15px" }}>
+            <div>
+              {isFeatured ? (
+                <h3><b>{data?.title}</b></h3>
+              ) : (
+                <h4><b>{data?.title}</b></h4>
+              )}
+            </div>
+            <div style={{ color: "#555" }}>{data?.desc}</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+/**
+ * Reusable Left Storyboard Column (md={4})
+ */
+export const StoryColumn = ({ data }) => (
+  <Col md={4}>
+    <img
+      style={{ width: "100%", borderRadius: "8px" }}
+      src={data?.img}
+      alt={data?.title}
+    />
+    <div className="mtop15p">
+      <BoardTag label="STORYBOARD" flavour="blue" />
+    </div>
+    <div className="mtop5p">
+      <h3><b>{data?.title}</b></h3>
+    </div>
+    <div style={{ color: "#555" }}>{data?.desc}</div>
+  </Col>
+);
+
+export const ViewAllButton = ({ onClick }) => (
+  <Row>
+    <div align="center" style={{ marginTop: "14px", marginBottom: "8px" }}>
+      <Button type="outline-dark" onClick={onClick}>
+        <Icon
+          type="FontAwesome"
+          name="fa-plus-circle"
+          size={11}
+          style={{ marginRight: "5px" }}
+        />
+        <b>View All Articles</b>
+      </Button>
+    </div>
+  </Row>
+);
+
+export const StoryCardShell = ({ data, viewBtn, children }) => (
+  <div className="list-group">
+    <div
+      className="list-group-item"
+      style={{ borderLeft: "5px solid #0d6efd", backgroundColor: "#e6f4ff" }}
+    >
+      <Row style={{ marginTop: "15px" }}>
+        <StoryColumn data={data} />
+        <Col md={8}>
+          <div><h5><b>Related Articles</b></h5></div>
+          {children}
+          {viewBtn?.required && (<ViewAllButton onClick={viewBtn?.onClick} />)}
+          
+        </Col>
+      </Row>
+    </div>
+  </div>
+);
