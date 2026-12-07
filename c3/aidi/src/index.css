@@ -15,6 +15,26 @@
       --border-subtle: #E2E8F0;
       --text-main: #0F172A;
       --text-muted: #475569;
+
+
+      --color-navy: #0a1425;
+  --color-white: #ffffff;
+  --color-surface: #F5F7FA;
+  --color-border: #E5EAF0;
+  --color-muted: #64748B;
+  --color-slate: #334155;
+
+  --font-heading: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --container-max: 1200px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+
+  --shadow-subtle: 0 1px 3px rgba(10, 20, 37, 0.05), 0 1px 2px rgba(10, 20, 37, 0.03);
+  --shadow-card: 0 10px 25px -5px rgba(10, 20, 37, 0.06), 0 4px 10px -2px rgba(10, 20, 37, 0.03);
+  --transition-base: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
     }
 
     html {
@@ -33,3 +53,9 @@
       font-family: 'Plus Jakarta Sans', 'Roboto', sans-serif;
       letter-spacing: -0.02em;
     }
+
+    .bg-surface {
+  background-color: var(--color-surface);
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+}

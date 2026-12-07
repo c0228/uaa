@@ -5,7 +5,7 @@ const Footer = () =>{
  return (<div>
     <footer>
     <div className="container-fluid">
-      <div className="row g-4 pb-4 border-bottom border-secondary border-opacity-25">
+      <div className="row g-4 pb-4">
         <div className="col-lg-5">
           <div className="d-flex align-items-center gap-2 mb-3">
             <svg width="32" height="32" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -36,10 +36,6 @@ const Footer = () =>{
             <li><i className="fa fa-server text-white me-2"></i> <b><u>Delivery</u>:</b> AWS S3 | Snowflake | SFTP | CSV</li>
           </ul>
         </div>
-      </div>
-
-      <div className="d-flex flex-column flex-sm-row justify-content-between align-items-center pt-3 small">
-        <span>&copy; 2026 Data Intelligence Inc. All rights reserved.</span>
       </div>
     </div>
   </footer>
