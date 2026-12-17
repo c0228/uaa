@@ -1,6 +1,7 @@
 import React from "react";
 import { Row, Col, Button, Icon } from "e-ui-react";
 import { BoardTag } from "@Components/NewsFeedModule/BoardTag/index.js";
+import AuthorIdentity from "@Components/NewsFeedModule/AuthorIdentity/index.js";
 
 /**
  * Reusable Article Card
@@ -69,6 +70,25 @@ export const StoryColumn = ({ data }) => (
       <h3><b>{data?.title}</b></h3>
     </div>
     <div style={{ color: "#555" }}>{data?.desc}</div>
+    <div className="mtop5p">
+      {["LocalIssues", "Elections", "Voting", "Candidates", "Polling", "Result"]?.map((d,i)=>{
+                                return (<span key={i} style={{ marginRight:'5px', marginBottom:'5px', fontSize:'12px', 
+                                    padding:'5px', border:'1px solid #555', color:'#555', 
+                                 borderRadius:'5px' }}>#{d}</span>);
+                            })}
+    </div>
+    <div style={{ display:'flex',  marginTop:'15px', marginBottom:'15px' }}>
+      <div style={{ width:'65%' }}>
+        <AuthorIdentity />
+      </div>
+      <div style={{ width:'35%' }}>
+        <div align="right" className="mtop5p">
+          <Button type="outline-primary">
+            <Icon type="FontAwesome" name="fa-binoculars" size={11}  style={{ marginRight:'5px' }} />
+            <b>Watch this Story</b></Button>
+        </div>
+      </div>
+    </div>
   </Col>
 );
 

@@ -28,6 +28,12 @@ const Header1 = ()=>{
       </li>
       <li className="nav-item">
         <a className="nav-link" href="#" style={{ color:'#777' }}>
+          {/*<Icon type="FontAwesome" name="fa-list-ol" size={10} style={{ marginRight:'5px' }} />*/}
+          <span><b>Watch Ideas</b></span>
+        </a>
+      </li>
+      <li className="nav-item">
+        <a className="nav-link" href="#" style={{ color:'#777' }}>
           {/*<Icon type="FontAwesome" name="fa-map-marker" size={10} style={{ marginRight:'5px' }} />*/}
           <span><b>My Local</b></span>
         </a>
