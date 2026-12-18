@@ -5,8 +5,12 @@ import AuthPage from "@Pages/AuthPage/index.js";
 import SetProfile from "@Pages/OnBoarding/SetProfile/index.js";
 import SetPostalCode from "@Pages/OnBoarding/SetPostalCode/index.js";
 import SetCategories from "@Pages/OnBoarding/SetCategories/index.js";
-import NewsList from "@Pages/NewsFeedPage/NewsList/index.js";
-import NewsCreate from "@Pages/NewsFeedPage/NewsCreate/index.js";
+import NewsList from "@Pages/Users/NewsFeedPage/NewsList/index.js";
+import NewsCreate from "@Pages/Users/NewsFeedPage/NewsCreate/index.js";
+import WatchIdeas from "@Pages/Users/WatchIdeasPage/index.js";
+import MyLocal from "@Pages/Users/MyLocalPage/index.js";
+import BrandCommunity from "@Pages/Users/BrandCommunityPage/index.js";
+
 import HomePage from "@Pages/HomePage/index.js";
 import Menu from "@Pages/Menu/index.js";
 import Authentication from "@Pages/Authentication/index.js";
@@ -29,7 +33,10 @@ export const AppRouting = ()=>{
          <Route exact path="/home" element={<HomePage />} />
          <Route exact path="/newsfeed" element={<NewsList />} />
          <Route exact path="/create-news" element={<NewsCreate />} />
-         
+         <Route exact path="/watch-ideas" element={<WatchIdeas />} />
+         <Route exact path="/my-local" element={<MyLocal />} />
+         <Route exact path="/brand-community" element={<BrandCommunity />} />
+
          <Route path='/Customer' element={<Authorization permissions={[PERMISSIONS.CUSTOMER]} />}>
             <Route path='MyDashboard' element={<AuthPage />} />
           </Route>

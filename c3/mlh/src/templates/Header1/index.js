@@ -3,55 +3,38 @@ import { Nav, Icon } from "e-ui-react";
 import { AppColors } from "@Utils/AppColors.js";
 import useAuth from "@Hooks/useAuth/index.js";
 
-const Header1 = ()=>{
+const Header1 = ({ activeId })=>{
  const { userDetails } = useAuth();
  useEffect(()=>{
    console.log("userDetails [Header2]: ", userDetails?.profilePic);
  },[]);
+ const NavMenuList = () =>{
+  const menus = [{ id:'newsFeed', label: 'News Feed', url:'newsfeed' },
+      { id:'watchIdeas', label: 'Watch Ideas', url:'watch-ideas' },
+      { id:'myLocal', label: 'My Local', url:'my-local' },
+      { id:'brandCommunity', label: 'Brand Community', url:'brand-community' }];
+  return (<div className="d-flex">
+      <ul className="navbar-nav">
+        {menus?.map((m,i)=>{
+          return (<li key={i} className="nav-item">
+            <a className={(activeId===m?.id)?"nav-link active":"nav-link"} href={process.env.PROJECT_URL+m?.url} 
+              style={{ color:(activeId===m?.id)?'#000':'#555' }}>
+              <span><b>{m?.label}</b></span>
+            </a>
+          </li>);
+        })}
+    </ul>
+   </div>);
+ };
  return ( <nav className="navbar navbar-expand-sm" 
    style={{ backgroundColor:'#fff', zIndex:2, boxShadow:'1px 1px 1px 1px #ccc' }}>
  <div className="container-fluid">
-
    <div align="center" style={{ fontFamily: 'BloomsFree', fontSize:'22px', letterSpacing:'3px' }}>
       <span style={{ color:'#000' }}>my</span>
       <span style={{ color:'#000' }}>local</span>
       <span style={{ color:'#000' }}>hook</span>
    </div>
-
-   <div className="d-flex">
-      <ul className="navbar-nav">
-      <li className="nav-item">
-        <a className="nav-link active" href="#" style={{ color:'#000' }}>
-         {/*<Icon type="FontAwesome" name="fa-newspaper-o" size={10} style={{ marginRight:'5px' }} /> */}
-         <span><b>News Feed</b></span>
-        </a>
-      </li>
-      <li className="nav-item">
-        <a className="nav-link" href="#" style={{ color:'#777' }}>
-          {/*<Icon type="FontAwesome" name="fa-list-ol" size={10} style={{ marginRight:'5px' }} />*/}
-          <span><b>Watch Ideas</b></span>
-        </a>
-      </li>
-      <li className="nav-item">
-        <a className="nav-link" href="#" style={{ color:'#777' }}>
-          {/*<Icon type="FontAwesome" name="fa-map-marker" size={10} style={{ marginRight:'5px' }} />*/}
-          <span><b>My Local</b></span>
-        </a>
-      </li>
-      <li className="nav-item">
-        <a className="nav-link" href="#" style={{ color:'#777' }}>
-          {/*<Icon type="FontAwesome" name="fa-list-ol" size={10} style={{ marginRight:'5px' }} />*/}
-          <span><b>Brand Community</b></span>
-        </a>
-      </li>
-    </ul>
-      {/*<div style={{ marginTop:'5px' }}>
-      <div style={{ borderBottom:'2px solid #000', paddingBottom:'2px' }}>
-         
-         
-      </div>
-      </div> */}
-   </div>
+   <NavMenuList />
    <div className="d-flex">
       <div>
          <img src={userDetails?.profilePic}  referrerPolicy="no-referrer" 

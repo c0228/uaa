@@ -1,6 +1,6 @@
 import React from "react";
 import { Row, Col, TextBox, Button, Icon } from "e-ui-react";
-import { getNewsListContext } from "@Pages/NewsFeedPage/NewsList/context.js";
+import { getNewsListContext } from "@Pages/Users/NewsFeedPage/NewsList/context.js";
 import './index.css';
 
 const TitleTopSection = () =>{

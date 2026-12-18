@@ -1,7 +1,7 @@
 
 import React, { useState, useEffect } from "react";
 import { Button, Icon } from "e-ui-react";
-import { getNewsListContext } from "@Pages/NewsFeedPage/NewsList/context.js";
+import { getNewsListContext } from "@Pages/Users/NewsFeedPage/NewsList/context.js";
 
 const ScrollToTop = () => {
     const newsListContext = getNewsListContext();

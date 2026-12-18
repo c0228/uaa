@@ -1,7 +1,7 @@
 import React from "react";
 import { Card, Row, Col, Select, Button, TextBox, TextArea, RichTextEditor, FileUpload } from "e-ui-react";
 import NewsPropertyTag from "@Components/NewsFeedModule/NewsPropertytag/index.js";
-// import { getNewsListContext } from "@Pages/NewsFeedPage/NewsList/context.js";
+// import { getNewsListContext } from "@Pages/Users/NewsFeedPage/NewsList/context.js";
 
 const BasicDetails = () =>{
  return (<div style={{ padding:'15px', border:'1px solid #dee2e6', backgroundColor:'#f9f9f9', marginBottom:'25px' }}>

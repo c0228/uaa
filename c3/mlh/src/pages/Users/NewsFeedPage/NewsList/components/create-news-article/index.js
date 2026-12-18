@@ -1,5 +1,5 @@
 import React, { useEffect } from "react";
-import { getNewsListContext } from "@Pages/NewsFeedPage/NewsList/context.js";
+import { getNewsListContext } from "@Pages/Users/NewsFeedPage/NewsList/context.js";
 import { ContainerFluid, Row, Col, Tab, Button, TextBox, TextArea, RichTextEditor, Card } from "e-ui-react";
 import BasicDetails from "./components/basic-details/index.js";
 import CreatePoll from "./components/create-poll/index.js";

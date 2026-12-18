@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { Row, Col, Button, Icon } from "e-ui-react";
-import { getNewsListContext } from "@Pages/NewsFeedPage/NewsList/context.js";
+import { getNewsListContext } from "@Pages/Users/NewsFeedPage/NewsList/context.js";
 
 const PollTitleHeader = () =>{
   const newsListContext = getNewsListContext();

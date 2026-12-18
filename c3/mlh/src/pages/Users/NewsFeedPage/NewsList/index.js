@@ -22,7 +22,7 @@ const NewsList = () =>{
  return (<NewsListContextProvider variables={initVariables}>
    <CreateNewsArticle />
    <ScrollToTop />
-   <Header1 />
+   <Header1 activeId="newsFeed" />
    {/*<TitleTopSection />*/}
    <ContainerFluid>
       <Row className="mtop15p">
