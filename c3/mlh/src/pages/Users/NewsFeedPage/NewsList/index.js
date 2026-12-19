@@ -25,46 +25,32 @@ const NewsList = () =>{
    <Header1 activeId="newsFeed" />
    {/*<TitleTopSection />*/}
    <ContainerFluid>
-      <Row className="mtop15p">
+   {data?.map((d,i1)=>{
+    if(d?.type==='STORY'){
+      return (<Row key={i1} className="mtop15p">
         <Col md={12}>
-          <SCardTemplate1 />
+          <SCardTemplate1 data={d} />
         </Col>
-      </Row>
-      <Row className="mtop15p">
-        <Col md={4}>
-          <NCardTemplate1 />
-        </Col>
-        <Col md={4}>
-          <NCardTemplate1 />
-        </Col>
-        <Col md={4}>
-          <NCardTemplate1 />
-        </Col>
-      </Row>
-      <Row>
-         {["",""]?.map((d,i)=>{
-            return(<Col key={i} md={6}><NCardTemplate2 /></Col>);
-         })}
-      </Row>
+      </Row>);
+    } else if(d?.type==='NEWS'){
+      return (<Row key={i1} className="mtop15p">
+        {d?.news?.map((n,i2)=>{
+          return (<Col key={i2} md={4}>
+            <NCardTemplate1 data={n} />
+          </Col>);
+        })}
+      </Row>);
+    } else if(d?.type==='SPECIAL_NEWS'){
+      return (<Row key={i1} className="mtop15p">
+        {d?.news?.map((n,i2)=>{
+          return (<Col key={i2} md={6}>
+            <NCardTemplate2 data={n} />
+          </Col>);
+        })}
+      </Row>);
+    }
+   })}
    </ContainerFluid>
- {/* <div style={{ marginBottom:'65px' }}>
-    <ContainerFluid className="mtop15p">
-    <Row>
-      {data?.map((d,i)=>{
-        return (<Col key={i} md={3}>
-          <NewsCard data={d} index={i} />
-        </Col>);
-      })}
-    </Row>
-    </ContainerFluid>
-  </div>
-   <ContainerFluid>
-      <Row>
-         {["",""]?.map((d,i)=>{
-            return(<Col key={i} md={6}><NCardTemplate1 /></Col>);
-         })}
-      </Row>
-   </ContainerFluid> */}
  </NewsListContextProvider>);
 };
 

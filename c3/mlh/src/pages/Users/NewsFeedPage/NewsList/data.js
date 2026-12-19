@@ -1,81 +1,253 @@
 export const data = [{
-    isBookMarked: false,
-    tagName: "Local Community",
-    img: "https://picsum.photos/id/1015/500/300",
-    date: "May 31, 2024",
-    likes: "13.5K",
-    dislikes: "3.5K",
-    title: "Community Clean-up Drive This Sunday",
-    desc: "Join your neighbors in keeping our community clean and green.",
-    tags: ["LocalEvents", "Nadergul"] 
- },{
-    isBookMarked: false,
-    tagName: "Food & Dining",
-    img: "https://picsum.photos/id/292/500/300",
-    date: "May 30, 2024",
-    likes: "3.5K",
-    dislikes: "1.5K",
-    title: "New Organic Market Opens in Nadergul",
-    desc: "Fresh organic produce now available every weekend.",
-    tags: ["CafesAndBakeries", "Nadergul"] 
- },{
-    isBookMarked: false,
-    tagName: "Local Community",
-    img: "https://picsum.photos/id/1071/500/300",
-    date: "May 29, 2024",
-    likes: "3.5K",
-    dislikes: "1.5K",
-    title: "Road Construction Update on Street",
-    desc: "Work in progress. Expect minor delays in traffic.",
-    tags: ["PublicIssues", "Nadergul"] 
- },{
-    isBookMarked: false,
-    tagName: "Local Community",
-    img: "https://picsum.photos/id/158/500/300",
-    date: "May 28, 2024",
-    likes: "3.5K",
-    dislikes: "1.5K",
-    title: "Cultural Festival 2024 Highlights",
-    desc: "Relive the moments from our amazing cultural festival.",
-    tags: ["LocalEvents", "Nadergul"] 
- },{
-    isBookMarked: false,
-    tagName: "Shopping & Services",
-    img: "https://picsum.photos/id/367/500/300",
-    date: "May 27, 2024",
-    likes: "3.5K",
-    dislikes: "1.5K",
-    title: "New Pharmacy Store Opening Soon",
-    desc: "Quality medicines and healthcare products.",
-    tags: ["LocalShops", "Nadergul"] 
- },{
-    isBookMarked: false,
-    tagName: "Food & Dining",
-    img: "https://picsum.photos/id/429/500/300",
-    date: "May 26, 2024",
-    likes: "3.5K",
-    dislikes: "1.5K",
-    title: "Top 10 Must-Try Street Foods",
-    desc: "Explore the best street food spots in our area.",
-    tags: ["StreetFood", "Nadergul"] 
- },{
-    isBookMarked: false,
-    tagName: "Health & Wellness",
-    img: "https://picsum.photos/id/64/500/300",
-    date: "May 25, 2024",
-    likes: "3.5K",
-    dislikes: "1.5K",
-    title: "Free Yoga Session This Weekend",
-    desc: "Join our free yoga session at the park.",
-    tags: ["Fitness", "Nadergul"] 
- },{
-    isBookMarked: false,
-    tagName: "Education",
-    img: "https://picsum.photos/id/20/500/300",
-    date: "May 24, 2024",
-    likes: "3.5K",
-    dislikes: "1.5K",
-    title: "School Admission Process 2024",
-    desc: "Important dates and documents required.",
-    tags: ["Schools", "Nadergul"] 
- }];
+    id: "str-01",
+    type: "STORY",
+    url: "#",
+    img: "https://cdn.i-scmp.com/sites/default/files/styles/1200x800/public/d8/images/canvas/2026/11/20/ac3fe4cb-8602-4f1f-b60f-9d61d454438b_67df5ce5.jpg?itok=4KnS3zD_&v=1795162062",
+    title: "Hyderabad metro Expansion",
+    desc: "Updates on Phase 3 corridor developments, including the new Airport Line and extensions to major residential hibs.",
+    tags:["LocalIssues","Elections","Voting","Candidates","Polling","Result"],
+    createdBy: {
+        profilePic: "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=120&q=80",
+        name: "Dr. Aris Thorne",
+        date: "April 16, 2026"
+    },
+    isWatching: false,
+    bookmark:{
+        story: "A",
+        exclude: [],
+        include: []
+    },
+    newsCount: 7,
+    news:[{
+        id: "str-news-01",
+        img: "https://cdn.i-scmp.com/sites/default/files/styles/1200x800/public/d8/images/canvas/2026/11/20/ac3fe4cb-8602-4f1f-b60f-9d61d454438b_67df5ce5.jpg?itok=4KnS3zD_&v=1795162062",
+        title: "The Future of Local Businesses: Building Stronger Communities",
+        desc: "Discover how local businesses are transforming neighborhoods through ..."
+    },{
+        id: "str-news-02",
+        img: "https://cdn.i-scmp.com/sites/default/files/styles/1200x800/public/d8/images/canvas/2026/11/20/ac3fe4cb-8602-4f1f-b60f-9d61d454438b_67df5ce5.jpg?itok=4KnS3zD_&v=1795162062",
+        title: "The Future of Local Businesses: Building Stronger Communities",
+        desc: "Discover how local businesses are transforming neighborhoods through ..."
+    },
+    {
+        id: "str-news-03",
+        img: "https://cdn.i-scmp.com/sites/default/files/styles/1200x800/public/d8/images/canvas/2026/11/20/ac3fe4cb-8602-4f1f-b60f-9d61d454438b_67df5ce5.jpg?itok=4KnS3zD_&v=1795162062",
+        title: "The Future of Local Businesses: Building Stronger Communities",
+        desc: "Discover how local businesses are transforming neighborhoods through ..."
+    },
+    {
+        id: "str-news-04",
+        img: "https://cdn.i-scmp.com/sites/default/files/styles/1200x800/public/d8/images/canvas/2026/11/20/ac3fe4cb-8602-4f1f-b60f-9d61d454438b_67df5ce5.jpg?itok=4KnS3zD_&v=1795162062",
+        title: "The Future of Local Businesses: Building Stronger Communities",
+        desc: "Discover how local businesses are transforming neighborhoods through ..."
+    },
+    {
+        id: "str-news-05",
+        img: "https://cdn.i-scmp.com/sites/default/files/styles/1200x800/public/d8/images/canvas/2026/11/20/ac3fe4cb-8602-4f1f-b60f-9d61d454438b_67df5ce5.jpg?itok=4KnS3zD_&v=1795162062",
+        title: "The Future of Local Businesses: Building Stronger Communities",
+        desc: "Discover how local businesses are transforming neighborhoods through ..."
+    },
+    {
+        id: "str-news-06",
+        img: "https://cdn.i-scmp.com/sites/default/files/styles/1200x800/public/d8/images/canvas/2026/11/20/ac3fe4cb-8602-4f1f-b60f-9d61d454438b_67df5ce5.jpg?itok=4KnS3zD_&v=1795162062",
+        title: "The Future of Local Businesses: Building Stronger Communities",
+        desc: "Discover how local businesses are transforming neighborhoods through ..."
+    }]
+},
+{
+    type: "NEWS",
+    newsCount: 6,
+    news:[{
+        id: "news-01",
+        img: "https://cdn.i-scmp.com/sites/default/files/styles/1200x800/public/d8/images/canvas/2026/11/20/ac3fe4cb-8602-4f1f-b60f-9d61d454438b_67df5ce5.jpg?itok=4KnS3zD_&v=1795162062",
+        activities: ["article", "poll", "ideas", "social_movements"],
+        url: "#",
+        category: "Community & Society",
+        subcategory: "Local Events",
+        title: "The Future of Local Businesses: Building Stronger Communities",
+        desc: "Discover how local businesses are transforming neighborhoods through innovation, community participation and sustainable growth.",
+        tags: ["LocalIssues","Elections","Voting","Candidates","Polling","Result"],
+        isBookmarked: false,
+        credits: {
+            likes: "3.5K",
+            dislikes: 0,
+            shares: 0,
+            voices: "214"
+        },  
+        createdBy: {
+            profilePic: "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=120&q=80",
+            name: "Dr. Aris Thorne",
+            date: "April 16, 2026"
+        },
+    },
+    {
+        id: "news-01",
+        img: "https://cdn.i-scmp.com/sites/default/files/styles/1200x800/public/d8/images/canvas/2026/11/20/ac3fe4cb-8602-4f1f-b60f-9d61d454438b_67df5ce5.jpg?itok=4KnS3zD_&v=1795162062",
+        activities: ["article", "poll", "ideas", "social_movements"],
+        url: "#",
+        category: "Community & Society",
+        subcategory: "Local Events",
+        title: "The Future of Local Businesses: Building Stronger Communities",
+        desc: "Discover how local businesses are transforming neighborhoods through innovation, community participation and sustainable growth.",
+        tags: ["LocalIssues","Elections","Voting","Candidates","Polling","Result"],
+        isBookmarked: false,
+        credits: {
+            likes: "3.5K",
+            dislikes: 0,
+            shares: 0,
+            voices: "214"
+        },
+        
+        createdBy: {
+            profilePic: "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=120&q=80",
+            name: "Dr. Aris Thorne",
+            date: "April 16, 2026"
+        },
+    },
+    {
+        id: "news-01",
+        img: "https://cdn.i-scmp.com/sites/default/files/styles/1200x800/public/d8/images/canvas/2026/11/20/ac3fe4cb-8602-4f1f-b60f-9d61d454438b_67df5ce5.jpg?itok=4KnS3zD_&v=1795162062",
+        activities: ["article", "poll", "ideas", "social_movements"],
+        url: "#",
+        category: "Community & Society",
+        subcategory: "Local Events",
+        title: "The Future of Local Businesses: Building Stronger Communities",
+        desc: "Discover how local businesses are transforming neighborhoods through innovation, community participation and sustainable growth.",
+        tags: ["LocalIssues","Elections","Voting","Candidates","Polling","Result"],
+        isBookmarked: false,
+        credits: {
+            likes: "3.5K",
+            dislikes: 0,
+            shares: 0,
+            voices: "214"
+        },
+        
+        createdBy: {
+            profilePic: "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=120&q=80",
+            name: "Dr. Aris Thorne",
+            date: "April 16, 2026"
+        },
+    },
+    {
+        id: "news-01",
+        img: "https://cdn.i-scmp.com/sites/default/files/styles/1200x800/public/d8/images/canvas/2026/11/20/ac3fe4cb-8602-4f1f-b60f-9d61d454438b_67df5ce5.jpg?itok=4KnS3zD_&v=1795162062",
+        activities: ["article", "poll", "ideas", "social_movements"],
+        url: "#",
+        category: "Community & Society",
+        subcategory: "Local Events",
+        title: "The Future of Local Businesses: Building Stronger Communities",
+        desc: "Discover how local businesses are transforming neighborhoods through innovation, community participation and sustainable growth.",
+        tags: ["LocalIssues","Elections","Voting","Candidates","Polling","Result"],
+        isBookmarked: false,
+        credits: {
+            likes: "3.5K",
+            dislikes: 0,
+            shares: 0,
+            voices: "214"
+        },
+        
+        createdBy: {
+            profilePic: "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=120&q=80",
+            name: "Dr. Aris Thorne",
+            date: "April 16, 2026"
+        },
+    },
+    {
+        id: "news-01",
+        img: "https://cdn.i-scmp.com/sites/default/files/styles/1200x800/public/d8/images/canvas/2026/11/20/ac3fe4cb-8602-4f1f-b60f-9d61d454438b_67df5ce5.jpg?itok=4KnS3zD_&v=1795162062",
+        activities: ["article", "poll", "ideas", "social_movements"],
+        url: "#",
+        category: "Community & Society",
+        subcategory: "Local Events",
+        title: "The Future of Local Businesses: Building Stronger Communities",
+        desc: "Discover how local businesses are transforming neighborhoods through innovation, community participation and sustainable growth.",
+        tags: ["LocalIssues","Elections","Voting","Candidates","Polling","Result"],
+        isBookmarked: false,
+        credits: {
+            likes: "3.5K",
+            dislikes: 0,
+            shares: 0,
+            voices: "214"
+        },
+        
+        createdBy: {
+            profilePic: "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=120&q=80",
+            name: "Dr. Aris Thorne",
+            date: "April 16, 2026"
+        },
+    },
+    {
+        id: "news-01",
+        img: "https://cdn.i-scmp.com/sites/default/files/styles/1200x800/public/d8/images/canvas/2026/11/20/ac3fe4cb-8602-4f1f-b60f-9d61d454438b_67df5ce5.jpg?itok=4KnS3zD_&v=1795162062",
+        activities: ["article", "poll", "ideas", "social_movements"],
+        url: "#",
+        category: "Community & Society",
+        subcategory: "Local Events",
+        title: "The Future of Local Businesses: Building Stronger Communities",
+        desc: "Discover how local businesses are transforming neighborhoods through innovation, community participation and sustainable growth.",
+        tags: ["LocalIssues","Elections","Voting","Candidates","Polling","Result"],
+        isBookmarked: false,
+        credits: {
+            likes: "3.5K",
+            dislikes: 0,
+            shares: 0,
+            voices: "214"
+        },
+        
+        createdBy: {
+            profilePic: "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=120&q=80",
+            name: "Dr. Aris Thorne",
+            date: "April 16, 2026"
+        },
+    }]
+},{
+    type: "SPECIAL_NEWS",
+    newsCount:2,
+    news:[{
+        id: "special-news-01",
+        activities: ["article", "poll", "ideas", "social_movements"],
+        url: "#",
+        img: "https://images.unsplash.com/photo-1519999482648-25049ddd37b1?auto=format&fit=crop&w=500&q=80",
+        title: "The Future of Local Businesses: Building Stronger Communities",
+        desc: "Discover how local businesses are transforming neighborhoods through innovation, community participation and sustainable growth.",
+        tags: ["LocalIssues","Elections","Voting","Candidates","Polling","Result"],
+        isBookmarked: false,
+        credits: {
+            likes: "3.5K",
+            dislikes: 0,
+            shares: 0,
+            voices: "214"
+        },
+        category: "Community & Society",
+        subcategory: "Local Events",
+        createdBy: {
+            profilePic: "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=120&q=80",
+            name: "Dr. Aris Thorne",
+            role: "Local Business Owner",
+            date: "April 16, 2026"
+        },
+    },{
+        id: "special-news-02",
+        activities: ["article", "poll", "ideas", "social_movements"],
+        url: "#",
+        img: "https://images.unsplash.com/photo-1519999482648-25049ddd37b1?auto=format&fit=crop&w=500&q=80",
+        title: "The Future of Local Businesses: Building Stronger Communities",
+        desc: "Discover how local businesses are transforming neighborhoods through innovation, community participation and sustainable growth.",
+        tags: ["LocalIssues","Elections","Voting","Candidates","Polling","Result"],
+        isBookmarked: false,
+        credits: {
+            likes: "3.5K",
+            dislikes: 0,
+            shares: 0,
+            voices: "214"
+        },
+        category: "Community & Society",
+        subcategory: "Local Events",
+        createdBy: {
+            profilePic: "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=120&q=80",
+            name: "Dr. Aris Thorne",
+            role: "Local Business Owner",
+            date: "April 16, 2026"
+        },
+    }]
+}];

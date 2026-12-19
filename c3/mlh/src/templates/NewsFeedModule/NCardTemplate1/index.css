@@ -1,6 +1,6 @@
 
 .newsFeedModule-nCardTemplate1-section { border:1px solid #ccc;border-radius:8px;
-    background-color:#fff;overflow:hidden; }
+    background-color:#fff;overflow:hidden;margin-bottom:15px; }
 .newsFeedModule-nCardTemplate1-imgSection { position:relative; }
 .newsFeedModule-nCardTemplate1-articleImg { width:100%;height:auto; }
 .newsFeedModule-nCardTemplate1-bookmarkSection { position:absolute;top:15px;right:18px; }
