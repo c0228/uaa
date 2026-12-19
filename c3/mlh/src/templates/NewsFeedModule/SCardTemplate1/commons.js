@@ -94,10 +94,12 @@ export const StoryColumn = ({ data }) => {
   </Col>);
 };
 
-export const ViewAllButton = ({ onClick }) => (
+export const ViewAllButton = ({ url }) => (
   <Row>
     <div align="center" style={{ marginTop: "14px", marginBottom: "8px" }}>
-      <Button type="outline-dark" onClick={onClick}>
+      <Button type="outline-dark" onClick={()=>{
+        window.location.href = process.env.PROJECT_URL + url;
+      }}>
         <Icon
           type="FontAwesome"
           name="fa-plus-circle"
@@ -121,7 +123,7 @@ export const StoryCardShell = ({ data, viewBtn, children }) => (
         <Col md={8}>
           <div><h5><b>Related Articles</b></h5></div>
           {children}
-          {viewBtn?.required && (<ViewAllButton onClick={viewBtn?.onClick} />)}
+          {viewBtn?.required && (<ViewAllButton url={data?.url} />)}
           
         </Col>
       </Row>

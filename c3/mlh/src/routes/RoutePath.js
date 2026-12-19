@@ -7,6 +7,7 @@ import SetPostalCode from "@Pages/OnBoarding/SetPostalCode/index.js";
 import SetCategories from "@Pages/OnBoarding/SetCategories/index.js";
 import NewsList from "@Pages/Users/NewsFeedPage/NewsList/index.js";
 import NewsCreate from "@Pages/Users/NewsFeedPage/NewsCreate/index.js";
+import NewsStory from "@Pages/Users/NewsFeedPage/NewsStory/index.js";
 import WatchIdeas from "@Pages/Users/WatchIdeasPage/index.js";
 import MyLocal from "@Pages/Users/MyLocalPage/index.js";
 import BrandCommunity from "@Pages/Users/BrandCommunityPage/index.js";
@@ -31,8 +32,11 @@ export const AppRouting = ()=>{
          <Route exact path="/onboarding/set-postal-code" element={<SetPostalCode />} />
          <Route exact path="/onboarding/choose-niches" element={<SetCategories />} />
          <Route exact path="/home" element={<HomePage />} />
+         {/** NewsFeed */}
          <Route exact path="/newsfeed" element={<NewsList />} />
          <Route exact path="/create-news" element={<NewsCreate />} />
+         <Route path="/story/:storyId" element={<NewsStory />} />
+          {/** Watch Ideas */}
          <Route exact path="/watch-ideas" element={<WatchIdeas />} />
          <Route exact path="/my-local" element={<MyLocal />} />
          <Route exact path="/brand-community" element={<BrandCommunity />} />

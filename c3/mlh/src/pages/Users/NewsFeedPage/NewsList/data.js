@@ -1,7 +1,7 @@
 export const data = [{
     id: "str-01",
     type: "STORY",
-    url: "#",
+    url: "story/hyderabad-city-metro-expansion",
     img: "https://cdn.i-scmp.com/sites/default/files/styles/1200x800/public/d8/images/canvas/2026/11/20/ac3fe4cb-8602-4f1f-b60f-9d61d454438b_67df5ce5.jpg?itok=4KnS3zD_&v=1795162062",
     title: "Hyderabad City metro Expansion",
     desc: "Updates on Phase 03 corridor developments, including the new Airport Line and extensions to major residential hibs.",
