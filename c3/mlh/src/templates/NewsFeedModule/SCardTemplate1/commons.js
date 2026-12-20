@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import { Row, Col, Button, Icon } from "e-ui-react";
 import { BoardTag } from "@Components/NewsFeedModule/BoardTag/index.js";
 import AuthorIdentity from "@Components/NewsFeedModule/AuthorIdentity/index.js";
-
+import NewsFeedTag from "@Components/NewsFeedModule/NewsFeedTag/index.js";
 /**
  * Reusable Article Card
  * variant: "compact" (default 2-col list) | "featured" (full-width lead row)
@@ -66,10 +66,7 @@ export const StoryColumn = ({ data }) => {
     </div>
     <div style={{ color: "#555" }}>{data?.desc}</div>
     <div className="mtop5p">
-      {data?.tags?.map((d,i)=>{
-        return (<span key={i} style={{ marginRight:'5px', marginBottom:'5px', fontSize:'12px', 
-          padding:'5px', border:'1px solid #555', color:'#555', borderRadius:'5px' }}>#{d}</span>);
-      })}
+      <NewsFeedTag tags={data?.tags} />
     </div>
     <div style={{ display:'flex',  marginTop:'15px', marginBottom:'15px' }}>
       <div style={{ width:'65%' }}>

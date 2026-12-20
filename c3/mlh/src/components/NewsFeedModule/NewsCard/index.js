@@ -1,6 +1,7 @@
 
 import React, { useState } from "react";
 import { Card, Badge, Icon } from "e-ui-react";
+import NewsFeedTag from "@Components/NewsFeedModule/NewsFeedTag/index.js";
 import './index.css';
 
 const NewsCard = ({ data, index }) => {
@@ -54,14 +55,7 @@ const NewsCard = ({ data, index }) => {
             <p className="card-text-custom">{data?.desc}</p>
 
             <div className="mt-auto d-flex">
-                {data?.tags?.map((d, i) => (
-                    <Badge
-                        key={i}
-                        type="secondary-o"
-                        label={"#" + d}
-                        size="11"
-                    />
-                ))}
+                <NewsFeedTag tags={data?.tags} />
             </div>
         </div>
     </Card>
