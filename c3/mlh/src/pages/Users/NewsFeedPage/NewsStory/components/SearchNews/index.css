@@ -1,0 +1,4 @@
+.mlh-section-story-search-news { display:flex;gap:8px; }
+.mlh-section-story-search-news-input {  border-top-right-radius:8px;border-bottom-right-radius:8px; }
+.mlh-section-story-search-news-icon-search { position:absolute;right:8px;top:7px; }
+.mlh-section-story-search-news-icon-search-i { color:#777; }

@@ -8,6 +8,8 @@ import StoryKPIs from "./components/StoryKPIs/index.js";
 import CoveredCategories from "./components/CoveredCategories/index.js";
 import StoryContributors from "./components/StoryContributors/index.js";
 
+import SearchNews from "./components/SearchNews/index.js";
+
 const NewsStory = () =>{
  const { storyId } = useParams();
  const data = {
@@ -86,6 +88,9 @@ const NewsStory = () =>{
           </div>
         </div>
         {/** */}
+      </Col>
+      <Col md={8}>
+        <SearchNews />
       </Col>
     </Row>
     <Row>
