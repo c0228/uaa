@@ -1,9 +1,10 @@
 import React from "react";
 import { useParams } from "react-router";
-import { ContainerFluid, Row, Col, Icon } from "e-ui-react";
+import { ContainerFluid, Row, Col, Card } from "e-ui-react";
 import Header1 from "@Templates/Header1/index.js";
 import Breadcrumb from "./components/Breadcrumb/index.js";
 import NewsFeedTag from "@Components/NewsFeedModule/NewsFeedTag/index.js";
+import StoryKPIs from "./components/StoryKPIs/index.js";
 import CoveredCategories from "./components/CoveredCategories/index.js";
 import StoryContributors from "./components/StoryContributors/index.js";
 
@@ -66,6 +67,10 @@ const NewsStory = () =>{
             <div style={{ marginTop:'8px' }}>
               <NewsFeedTag tags={data?.tags} />
             </div>
+
+            <StoryKPIs />
+
+
             <CoveredCategories data={data?.coveredCategories} />
             <StoryContributors data={data?.storyContributors} />
             {/* */}
