@@ -1,12 +1,11 @@
 import React from "react";
-import { Icon } from "e-ui-react";
+import SectionTitleHeader from "@Components/UIElements/SectionTitleHeader/index.js";
 import './index.css';
 
 const StoryContributors = ({ data }) =>{
  const UserContributor = ({ data }) =>{
     return (<div className="mt-3 mb-3 p-3 rounded-3 border d-flex align-items-center gap-3 h-100"  style={{ backgroundColor:'#fff' }}>
-     <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&amp;fit=crop&amp;w=160&amp;q=80" 
-            alt="Meera Nair" className="mlh-story-contributors-avatar" />
+     <img src={data?.img} alt={data?.name} className="mlh-story-contributors-avatar" />
      <div>
         <div className="fw-bold">{data?.name}</div>
         <div className="text-secondary small">{data?.role}</div>
@@ -17,21 +16,14 @@ const StoryContributors = ({ data }) =>{
      </div>
     </div>);
  };
- return (<div className="list-group">
-    <div className="list-group-item mtop15p" style={{ backgroundColor:'#daeafd' }}>
+ return (<div>
     {/** */}
-        <div><h5 style={{ marginTop:'5px' }}>
-            <Icon type="FontAwesome" name="fa-users" style={{ marginRight:'8px' }} />
-            <b>Story Contributors</b>
-            </h5>
-        </div>
-
-        {data?.map((d,i)=>{
-            return <UserContributor key={i} data={d} />
-        })}
+    <SectionTitleHeader icon="fa-users" label="Story Contributors" />
+    {data?.map((d,i)=>{
+        return <UserContributor key={i} data={d} />
+    })}
     {/** */}
-    </div>
- </div>);
+</div>);
 };
 
 export default StoryContributors;

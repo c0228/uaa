@@ -4,6 +4,7 @@ import { ContainerFluid, Row, Col, Icon } from "e-ui-react";
 import Header1 from "@Templates/Header1/index.js";
 import Breadcrumb from "./components/Breadcrumb/index.js";
 import NewsFeedTag from "@Components/NewsFeedModule/NewsFeedTag/index.js";
+import CoveredCategories from "./components/CoveredCategories/index.js";
 import StoryContributors from "./components/StoryContributors/index.js";
 
 const NewsStory = () =>{
@@ -24,7 +25,27 @@ const NewsStory = () =>{
           img: 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=160&q=80', 
           role: 'News Contributor', 
           articles: 14 
-        }]
+        }],
+  coveredCategories:[{ category:"Local Community", 
+        subcategory: "Neighborhood Updates" 
+    },{ category:"Local Community", 
+        subcategory: "Public Issues" 
+    },{
+        category:"Food & Dinning", 
+        subcategory: "Street Food" 
+    },{
+        category:"Shopping & Services", 
+        subcategory: "Salons & Spas" 
+    },{
+        category:"Education & Learning", 
+        subcategory: "Colleges" 
+    },{
+        category:"Education & Learning", 
+        subcategory: "Coaching Centers" 
+    },{
+        category:"Education & Learning", 
+        subcategory: "Educational Events" 
+    }]
  };
  return (<>
   <Header1 activeId="newsFeed" />
@@ -45,6 +66,7 @@ const NewsStory = () =>{
             <div style={{ marginTop:'8px' }}>
               <NewsFeedTag tags={data?.tags} />
             </div>
+            <CoveredCategories data={data?.coveredCategories} />
             <StoryContributors data={data?.storyContributors} />
             {/* */}
           </div>
