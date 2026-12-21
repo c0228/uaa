@@ -3,7 +3,7 @@ import React from "react";
 const Breadcrumb = ({ data }) =>{
   return (<>
   <div className="list-group">
-    <div className="list-group-item" style={{ backgroundColor:'#f5f5f5' }}>
+    <div className="list-group-item">
       <ul className="breadcrumb" style={{ marginBottom:'0px' }}>
         {data?.map((d,i)=>{
           if(i==data.length-1){

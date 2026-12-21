@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useEffect } from "react";
 import { useParams } from "react-router";
 import { ContainerFluid, Row, Col, Card } from "e-ui-react";
 import Header1 from "@Templates/Header1/index.js";
@@ -12,6 +12,9 @@ import SearchNews from "./components/SearchNews/index.js";
 
 const NewsStory = () =>{
  const { storyId } = useParams();
+ useEffect(()=>{
+    document.body.style.backgroundColor='#f9f9f9';
+ },[]);
  const data = {
   breadcrumb: [{ url: process.env.PROJECT_URL+'newsfeed', label: 'News Feed' },
             { url: '#', label: 'Hyderabad City metro Expansion' }],

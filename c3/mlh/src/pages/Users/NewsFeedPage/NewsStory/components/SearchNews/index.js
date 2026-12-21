@@ -49,6 +49,30 @@ const SearchNews = ({ data }) =>{
         </Col>);
     })}
  </Row>
+
+ <Row>
+    <Col md={6}>
+        <div style={{ marginTop:'10px' }}>
+            <span className="text-secondary me-1">Total Articles in Story:</span> 
+            <span className="me-1"><b>50</b></span>
+            <span className="me-1">|</span>
+            <span className="text-secondary me-1">Page</span> 
+            <span className="me-1"><b>1</b></span>
+            <span className="text-secondary me-1">of</span>
+            <span className="me-1"><b>6</b></span>
+        </div>
+    </Col>
+    <Col md={6}>
+        <ul class="pagination">
+            <li class="page-item disabled"><a class="page-link" href="#">Previous</a></li>
+            <li class="page-item active"><a class="page-link" href="#">1</a></li>
+            <li class="page-item"><a class="page-link" href="#">2</a></li>
+            <li class="page-item"><a class="page-link" href="#">3</a></li>
+            <li class="page-item"><a class="page-link" href="#">Next</a></li>
+        </ul>
+    </Col>
+ </Row>
+
  </>);
 };
 
