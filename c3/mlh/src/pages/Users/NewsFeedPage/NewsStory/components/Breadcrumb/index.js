@@ -1,7 +1,8 @@
 import React from "react";
 
 const Breadcrumb = ({ data }) =>{
-  return (<div className="list-group">
+  return (<>
+  <div className="list-group">
     <div className="list-group-item" style={{ backgroundColor:'#f5f5f5' }}>
       <ul className="breadcrumb" style={{ marginBottom:'0px' }}>
         {data?.map((d,i)=>{
@@ -13,7 +14,8 @@ const Breadcrumb = ({ data }) =>{
         })}
       </ul>
     </div>
-  </div>);
+  </div>
+  </>);
 };
 
 export default Breadcrumb;
