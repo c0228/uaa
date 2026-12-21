@@ -14,7 +14,7 @@ const SearchNews = () =>{
             onChange={(event) =>SearchHandler(event)}
             onKeyDown={(event) =>SearchHandler(event)} />
         <span className="mlh-section-story-search-news-icon-search">
-            <i class="fa fa-search" className="mlh-section-story-search-news-icon-search-i"></i>
+            <i className="mlh-section-story-search-news-icon-search-i fa fa-search"></i>
         </span>
     </div>
  </div>
@@ -25,7 +25,7 @@ const SearchNews = () =>{
     <span className="text-secondary me-1">of</span>
     <span className="me-1"><b>50</b></span>
     <span className="text-secondary me-1">articles</span>
-    <span>|</span>
+    <span className="me-1">|</span>
     <span className="text-secondary me-1">Page</span>
     <span className="me-1"><b>1</b></span>
     <span className="text-secondary me-1">of</span>
