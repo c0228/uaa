@@ -17,17 +17,16 @@ const NewsStory = () =>{
   desc: 'Updates on Phase 03 corridor developments, including the new Airport Line and extensions to major residential hubs across Hyderabad.',
   img: 'https://cdn.i-scmp.com/sites/default/files/styles/1200x800/public/d8/images/canvas/2026/11/20/ac3fe4cb-8602-4f1f-b60f-9d61d454438b_67df5ce5.jpg',
   tags:["LocalIssues","Elections","Voting","Candidates","Polling","Result"],
-  storyContributors:[{ 
-          name: 'Meera Nair', 
-          img: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=160&q=80',
-          role: 'Storyboard Creator' 
-        },
-        { name: 'Rohan Kulkarni',
-          img: 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=160&q=80', 
-          role: 'News Contributor', 
-          articles: 14 
-        }],
-  coveredCategories:[{ category:"Local Community", 
+  kpis: [{
+      "icon": "fa-newspaper-o",
+      "label": "Total Articles",
+      "value": 50
+  },{
+      "icon": "fa-binoculars",
+      "label": "Story Watchers",
+      "value": 1250
+  }],
+    coveredCategories:[{ category:"Local Community", 
         subcategory: "Neighborhood Updates" 
     },{ category:"Local Community", 
         subcategory: "Public Issues" 
@@ -46,7 +45,17 @@ const NewsStory = () =>{
     },{
         category:"Education & Learning", 
         subcategory: "Educational Events" 
-    }]
+    }],
+  storyContributors:[{ 
+          name: 'Meera Nair', 
+          img: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=160&q=80',
+          role: 'Storyboard Creator' 
+        },
+        { name: 'Rohan Kulkarni',
+          img: 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=160&q=80', 
+          role: 'News Contributor', 
+          articles: 14 
+        }],
  };
  return (<>
   <Header1 activeId="newsFeed" />
@@ -68,7 +77,7 @@ const NewsStory = () =>{
               <NewsFeedTag tags={data?.tags} />
             </div>
 
-            <StoryKPIs />
+            <StoryKPIs kpis={data?.kpis} />
 
 
             <CoveredCategories data={data?.coveredCategories} />

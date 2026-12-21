@@ -1,0 +1,6 @@
+.mlh-section-kpis-left { width:50%;padding-right:15px; }
+.mlh-section-kpis-right { width:50%; }
+.mlh-section-kpis-kpiCard { align-items:center;justify-content:center;  }
+.mlh-section-kpis-icon-segment { width:30%; }
+.mlh-section-kpis-data-segment { width:70%; }
+.mlh-section-kpis-circular-icon { background-color:#eee;border-radius:50%;padding:8px;border:1px solid #ccc;margin-right:5px; }
