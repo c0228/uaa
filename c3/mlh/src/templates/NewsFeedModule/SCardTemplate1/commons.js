@@ -3,6 +3,7 @@ import { Row, Col, Button, Icon } from "e-ui-react";
 import { BoardTag } from "@Components/NewsFeedModule/BoardTag/index.js";
 import AuthorIdentity from "@Components/NewsFeedModule/AuthorIdentity/index.js";
 import NewsFeedTag from "@Components/NewsFeedModule/NewsFeedTag/index.js";
+import StoryWatchBtnToggle from "@Components/NewsFeedModule/StoryWatchBtnToggle/index.js";
 /**
  * Reusable Article Card
  * variant: "compact" (default 2-col list) | "featured" (full-width lead row)
@@ -47,7 +48,6 @@ export const NFCard = ({ index, data, variant = "compact" }) => {
  * Reusable Left Storyboard Column (md={4})
  */
 export const StoryColumn = ({ data }) => {
-  const [isWatching, setIsWatching] = useState(data?.isWatching);
   return (
   <Col md={4}>
     <img
@@ -74,17 +74,7 @@ export const StoryColumn = ({ data }) => {
       </div>
       <div style={{ width:'35%' }}>
         <div align="right" className="mtop5p">
-          {isWatching?(<>
-            <Button type="outline-success" onClick={()=>setIsWatching(!isWatching)}>
-              <Icon type="FontAwesome" name="fa-check" size={11}  style={{ marginRight:'5px' }} />
-              <b>Watching</b>
-            </Button>
-            </>):(<>
-            <Button type="primary" onClick={()=>setIsWatching(!isWatching)}>
-              <Icon type="FontAwesome" name="fa-binoculars" size={11}  style={{ marginRight:'5px' }} />
-              <b>Watch this Story</b>
-            </Button>
-          </>)}
+          <StoryWatchBtnToggle isWatching={data?.isWatching} />
         </div>
       </div>
     </div>
