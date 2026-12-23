@@ -11,6 +11,7 @@ import NewsStory from "@Pages/Users/NewsFeedPage/NewsStory/index.js";
 import WatchIdeas from "@Pages/Users/WatchIdeasPage/index.js";
 import MyLocal from "@Pages/Users/MyLocalPage/index.js";
 import BrandCommunity from "@Pages/Users/BrandCommunityPage/index.js";
+import Explore from "@Pages/Users/ExplorePage/index.js";
 
 import HomePage from "@Pages/HomePage/index.js";
 import Menu from "@Pages/Menu/index.js";
@@ -40,6 +41,8 @@ export const AppRouting = ()=>{
          <Route exact path="/watch-ideas" element={<WatchIdeas />} />
          <Route exact path="/my-local" element={<MyLocal />} />
          <Route exact path="/brand-community" element={<BrandCommunity />} />
+         <Route exact path="/explore" element={<Explore />} />
+
 
          <Route path='/Customer' element={<Authorization permissions={[PERMISSIONS.CUSTOMER]} />}>
             <Route path='MyDashboard' element={<AuthPage />} />

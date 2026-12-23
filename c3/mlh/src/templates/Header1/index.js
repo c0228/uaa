@@ -9,8 +9,9 @@ const Header1 = ({ activeId })=>{
    console.log("userDetails [Header2]: ", userDetails?.profilePic);
  },[]);
  const NavMenuList = () =>{
-  const menus = [{ id:'newsFeed', label: 'News Feed', url:'newsfeed' },
+  const menus = [{ id:'newsFeed', label: 'News Feed', url:'newsfeed' }, 
       { id:'watchIdeas', label: 'Watch Ideas', url:'watch-ideas' },
+      { id:'explore', label: 'Explore', url:'explore' },
       { id:'myLocal', label: 'My Local', url:'my-local' },
       { id:'brandCommunity', label: 'Brand Community', url:'brand-community' }];
   return (<div className="d-flex">
