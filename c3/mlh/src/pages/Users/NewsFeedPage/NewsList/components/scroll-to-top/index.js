@@ -22,6 +22,9 @@ const ScrollToTop = () => {
                 <Button type="dark" size={11}>
                     <Icon type="FontAwesome" name="fa-search" size={15} />
                 </Button>
+                <Button type="dark" size={11}>
+                    <Icon type="FontAwesome" name="fa-th" size={16} />
+                </Button>
                 <Button type="dark" size={11} onClick={()=>CreateArticleHandler()}>
                     <Icon type="FontAwesome" name="fa-plus-circle" size={16} />
                 </Button>
